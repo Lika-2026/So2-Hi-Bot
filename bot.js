@@ -1,3 +1,4 @@
+
 console.log("Hi there!");
 console.log("I am excited to talk to you");
 
@@ -19,18 +20,20 @@ console.log(nicknameIntroduction);
 
 bot = "awesometeacherbot";
 
-const newNicknameGreeting = (`I love my nickname but I wish people would call me ${bot}.`);
+const newNicknameGreeting = (`I love my nickname, but I wish people would call me ${bot}.`);
 console.log(newNicknameGreeting);
 
-favoriteSubject = "Computer Science";
+let favoriteSubject = "Computer Science";
 console.log(`My favorite subject is ${favoriteSubject}.`);
 
-console.log("well, it was nice talk to you, Have a nice day");
+console.log("Well, it was nice talking to you. Have a nice day!");
 
-//ბონუსი
-console.log("well, it was nice talk to you, Have a nice day")
-console.log(`My name is ${bot}.`);
+// BONUS
+
+console.log("Well, it was nice talking to you. Have a nice day!");
+
+console.log(`My name is Teacherbot.`);
 console.log(`I live in ${botLocation}.`);
-console.log(`My nickname is ${bot}.`);
-console.log(`I love my nickname but I wish people would call me ${bot}.`);
+console.log(`My nickname is professorbot.`);
+console.log(`I love my nickname, but I wish people would call me awesometeacherbot.`);
 console.log(`My favorite subject is ${favoriteSubject}.`);
